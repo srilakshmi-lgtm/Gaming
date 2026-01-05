@@ -4,7 +4,7 @@
 
 // Load environment variables (e.g., via vlucas/phpdotenv or server env)
 // IMPORTANT: Replace with your actual database credentials or set them as environment variables
-$apiKey = getenv('GEMINI_API_KEY') ?: 'AIzaSyCL2fVYycj-BDwfQKlVPPQo7U61U0THcjI';
+$apiKey = getenv('GEMINI_API_KEY') ?: 'enter your key';
 $dbHost = getenv('DB_HOST') ?: 'localhost:3307';
 $dbUser = getenv('DB_USER') ?: 'root';
 $dbPass = getenv('DB_PASS') ?: '';
@@ -276,4 +276,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
 
     <script src="assets/js/quiz.js"></script>
 </body>
+
 </html>
