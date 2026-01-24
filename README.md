@@ -16,6 +16,7 @@ Leaderboard for ranking users
 User profile and score tracking
 
 Simple and user-friendly interface
+
 🎯 Purpose
 
 To provide an efficient, automated, and secure platform for conducting online quizzes and assessments.
